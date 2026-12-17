@@ -1,0 +1,22 @@
+{
+    "name": "dwiratna6/looteria",
+    "require": {
+        "php": ">=8.2",
+        "ext-mysqli": "*",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "ext-mbstring": "*",
+        "ext-curl": "*",
+        "ext-gd": "*",
+        "ext-zip": "*",
+        "ext-intl": "*",
+        "ext-fileinfo": "*",
+        "ext-exif": "*",
+        "ext-bcmath": "*",
+        "ext-openssl": "*",
+        "ext-json": "*",
+        "ext-xml": "*",
+        "ext-dom": "*",
+        "ext-ctype": "*"
+    }
+}
