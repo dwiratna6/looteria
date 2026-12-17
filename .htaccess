@@ -1,0 +1,12 @@
+# Matikan daftar isi folder
+Options -Indexes
+
+# Blok file yang tidak boleh dibuka dari browser
+<FilesMatch "(^\.|\.(sql|md|log|ini|bak)$)">
+    Require all denied
+</FilesMatch>
+
+# Aktifkan baris di bawah SETELAH HTTPS (SSL) aktif di hosting
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]

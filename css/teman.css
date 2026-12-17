@@ -1,0 +1,91 @@
+.halaman-teman {
+    box-sizing: border-box;
+    max-width: 900px;
+    margin: 26px auto 40px;
+    padding: 0 4%;
+}
+
+.halaman-teman .kotak {
+    box-sizing: border-box;
+    padding: 32px 36px;
+    margin: 8px;
+    color: var(--teks, #ffffff);
+    background: var(--kotak, #1a1f4a);
+    border: none;
+    border-radius: 0;
+    box-shadow:
+        0 -8px 0 0 #9b7bff,
+        0 8px 0 0 #9b7bff,
+        -8px 0 0 0 #9b7bff,
+        8px 0 0 0 #9b7bff,
+        inset 0 0 0 5px #3b2f8a;
+}
+
+.halaman-teman .judul-bagian { margin-top: 28px; }
+.halaman-teman .redup { color: var(--redup); margin: 8px 0 0; }
+
+.baris-teman {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 2px solid #2c3380;
+}
+.baris-teman .info { display: flex; flex-direction: column; min-width: 0; }
+.baris-teman .nama { font-weight: 600; overflow-wrap: anywhere; }
+.kode { color: var(--redup); font-size: 13px; }
+.baris-teman .aksi { display: flex; align-items: center; gap: 8px; flex: none; }
+.form-aksi { margin: 0; }
+
+.lencana {
+    display: inline-block;
+    min-width: 20px;
+    padding: 0 6px;
+    margin-left: 4px;
+    font-size: 12px;
+    line-height: 20px;
+    text-align: center;
+    color: #fff;
+    background: #e5484d;
+    border-radius: 999px;
+}
+
+.kepala-chat { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; }
+.kepala-chat .judul-halaman { margin: 0; }
+
+#daftar-pesan {
+    height: clamp(300px, calc(100vh - 380px), 560px);
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px;
+    margin-bottom: 14px;
+    background: #0f1436;
+    border: 3px solid var(--garis, #9a86ea);
+    border-radius: 6px;
+}
+#daftar-pesan:empty::before {
+    content: 'Belum ada pesan. Mulai percakapan!';
+    margin: auto;
+    color: var(--redup);
+}
+
+.gelembung {
+    max-width: 75%;
+    padding: 8px 12px;
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+}
+.gelembung .teks { white-space: pre-wrap; }
+.gelembung .waktu { margin-top: 2px; font-size: 11px; opacity: 0.7; text-align: right; }
+.gelembung.keluar { align-self: flex-end; color: #06123a; background: var(--biru, #4aa8ff); }
+.gelembung.masuk { align-self: flex-start; background: #2c3380; }
+
+@media (max-width: 820px) {
+    .halaman-teman { padding: 0 3%; }
+    .halaman-teman .kotak { padding: 22px 18px; }
+    .baris-teman { flex-direction: column; align-items: flex-start; }
+    .gelembung { max-width: 88%; }
+}

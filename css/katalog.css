@@ -1,0 +1,70 @@
+.beranda { padding-top: 30px; padding-bottom: 60px; }
+.hero { padding: 40px 0 50px; }
+.judul-besar {
+    font-size: clamp(64px, 13vw, 128px);
+    color: #fff;
+    text-shadow: 0 0 30px #fff, 0 0 60px #b9a6ff;
+}
+.tagline { margin: 10px 0 30px; letter-spacing: 0.35em; font-size: 14px; color: #fff; }
+
+.tombol-download {
+    display: inline-block;
+    font-size: 20px;
+    color: #fff;
+    text-decoration: none;
+    background: #000;
+    border: 2px solid var(--garis);
+    border-radius: 8px;
+    padding: 12px 36px;
+    transition: 0.2s;
+}
+.tombol-download:hover { background: #1c2260; transform: scale(1.05); color: #fff; }
+
+.ajakan {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.halaman-katalog, .halaman-game { padding-top: 24px; padding-bottom: 60px; }
+.filter { margin: 20px 0; }
+
+.kartu-game {
+    display: block;
+    height: 100%;
+    color: var(--teks);
+    text-decoration: none;
+    background: var(--kotak);
+    border: 3px solid #5b4cb0;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: 0.2s;
+}
+a.kartu-game:hover { transform: translateY(-4px); border-color: var(--biru); color: var(--teks); }
+.kartu-game img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+.kartu-game .isi { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 2px; }
+.kartu-game .kecil { color: var(--redup); }
+.kartu-game .harga { color: var(--kuning); margin-top: 4px; }
+
+.cover-besar { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block; }
+.meta { color: var(--redup); font-size: 14px; margin: 0 0 12px; }
+.label-kecil {
+    display: inline-block;
+    margin: 0 4px 4px 0;
+    padding: 0 10px;
+    font-size: 13px;
+    border: 2px solid var(--garis);
+    border-radius: 999px;
+}
+.label-kecil.platform { border-color: var(--biru); color: var(--biru); }
+
+.panel-beli .btn { width: 100%; }
+.harga-besar { font-size: 28px; font-weight: bold; color: var(--kuning); margin: 0 0 14px; }
+
+.baris-produk { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-bottom: 1px solid #2c3380; }
+.baris-produk img { width: 36px; height: 36px; object-fit: contain; image-rendering: pixelated; }
+.baris-produk span:nth-child(2) { flex: 1; }
+.baris-produk .harga { color: var(--kuning); font-size: 14px; }

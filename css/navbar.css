@@ -1,0 +1,155 @@
+.navbar {
+    position: relative;
+    z-index: 20;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 16px 4%;
+    background: transparent;
+}
+
+.navbar-brand { margin: 0; padding: 0; }
+.logo { height: 72px; display: block; }
+
+.menu {
+    --bs-nav-link-padding-x: 0;
+    --bs-nav-link-padding-y: 4px;
+    --bs-nav-link-font-size: clamp(14px, 1.2vw, 20px);
+    flex: 1;
+    justify-content: center;
+    gap: clamp(12px, 1.6vw, 40px);
+}
+.menu .nav-link { color: var(--teks); transition: 0.2s; white-space: nowrap; }
+.menu .nav-link:hover,
+.menu .nav-link.active { color: var(--biru); }
+
+.kanan {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.ikon-musik {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    background: transparent;
+    border: 3px solid var(--garis);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.ikon-musik img { width: 26px; height: 26px; }
+.ikon-musik:hover { transform: scale(1.08); }
+.ikon-musik[aria-pressed="true"] {
+    border-color: var(--biru);
+    box-shadow: 0 0 10px rgba(74, 168, 255, 0.6);
+}
+
+.pil {
+    --bs-btn-padding-x: clamp(18px, 2.2vw, 38px);
+    --bs-btn-padding-y: 8px;
+    --bs-btn-border-width: 3px;
+    font-size: clamp(13px, 1.2vw, 18px);
+    transition: 0.2s;
+}
+.pil:hover { filter: brightness(1.1); transform: translateY(-2px); }
+
+.pil.active {
+    background: var(--biru);
+    border-color: var(--biru);
+    color: #06123a;
+}
+
+.logo-teks {
+    display: block;
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 1;
+    color: #fff;
+    text-shadow: 0 0 10px #b9a6ff, 0 0 24px #7e6bf0;
+}
+.latar-pantai .logo-teks { text-shadow: 0 0 6px rgba(50, 60, 170, 0.8), 0 0 14px #7e6bf0; }
+
+@media (min-width: 1200px) {
+    .navbar {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        align-items: center;
+        column-gap: 24px;
+    }
+    .navbar-collapse { min-width: 0; }
+    .menu { flex-wrap: nowrap; }
+}
+
+@media (max-width: 1199.98px) {
+    .navbar { padding: 10px 4%; gap: 12px; }
+    .navbar-brand { order: 1; flex-shrink: 0; }
+    .kanan { order: 2; margin-left: auto; gap: 10px; flex-shrink: 0; }
+    .navbar-collapse { order: 3; width: 100%; }
+
+    .navbar-toggler {
+        width: 38px;
+        height: 38px;
+        display: grid;
+        place-items: center;
+        padding: 0;
+        border: 3px solid var(--garis);
+        border-radius: 50%;
+    }
+    .navbar-toggler:focus { box-shadow: none; }
+    .navbar-toggler-icon { width: 18px; height: 18px; filter: invert(1); }
+
+    .navbar-collapse.show,
+    .navbar-collapse.collapsing {
+        margin-top: 4px;
+        padding: 6px 18px;
+        background: rgba(14, 18, 56, 0.94);
+        border: 2px solid var(--garis);
+        border-radius: 6px;
+    }
+    .menu { gap: 0; }
+    .menu .nav-link { padding: 10px 0; font-size: 18px; border-bottom: 1px solid #2c3380; }
+    .menu .nav-item:last-child .nav-link { border-bottom: 0; }
+}
+
+@media (max-width: 820px) {
+    .logo { height: 52px; }
+    .logo-teks { font-size: 30px; }
+    .ikon-musik { width: 38px; height: 38px; }
+    .ikon-musik img { width: 22px; height: 22px; }
+    .pil { --bs-btn-padding-x: 20px; --bs-btn-padding-y: 6px; }
+}
+
+@media (max-width: 420px) {
+    .logo-teks { font-size: 24px; }
+    .kanan { gap: 6px; }
+    .ikon-musik, .navbar-toggler { width: 34px; height: 34px; }
+    .pil { --bs-btn-padding-x: 12px; --bs-btn-padding-y: 5px; font-size: 12px; }
+}
+
+@media (max-width: 380px) {
+    .navbar { padding: 8px 3%; gap: 8px; }
+    .logo-teks { font-size: 20px; }
+    .kanan { gap: 4px; }
+    .ikon-musik, .navbar-toggler { width: 30px; height: 30px; border-width: 2px; }
+    .ikon-musik img { width: 18px; height: 18px; }
+    .pil { --bs-btn-padding-x: 9px; --bs-btn-padding-y: 4px; --bs-btn-border-width: 2px; font-size: 11px; }
+}
+
+.menu .lencana {
+    display: inline-block;
+    min-width: 18px;
+    padding: 0 5px;
+    margin-left: 4px;
+    font-size: 11px;
+    line-height: 18px;
+    text-align: center;
+    color: #fff;
+    background: #e5484d;
+    border-radius: 999px;
+}

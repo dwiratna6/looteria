@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+uploads/game/*
+!uploads/game/gacharia-demo.png
+!uploads/game/game_1796642796667.zip
+!uploads/game/game_1796643817205.zip
+assets/cover/cover_*
+!assets/cover/cover_1796642796578.png
+!assets/cover/cover_1796643817695.png

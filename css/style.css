@@ -1,0 +1,212 @@
+:root {
+    --kotak: #161c47;
+    --garis: #9a86ea;
+    --teks: #eef0ff;
+    --redup: #aab0e0;
+    --biru: #4aa8ff;
+    --hijau: #5de0a5;
+    --kuning: #ffd36b;
+    --merah: #ff8494;
+
+    --bs-link-color-rgb: 143, 208, 255;
+    --bs-link-hover-color-rgb: 143, 208, 255;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Pixelify Sans', monospace;
+    font-size: 15px;
+    line-height: normal;
+    color: var(--teks);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.latar-langit { background-image: url('../assets/bg_langit.png'); }
+.latar-pantai { background-image: url('../assets/bg_pantai.png'); }
+
+img { max-width: 100%; vertical-align: baseline; }
+h1, h2 { margin: 0; font-weight: bold; line-height: normal; }
+p { margin: 1em 0; }
+
+@keyframes muncul {
+    from { opacity: 0; transform: translateY(18px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+main { animation: muncul 0.5s ease; }
+
+.kotak {
+    position: relative;
+    background: var(--kotak);
+    border: 3px solid var(--garis);
+    border-radius: 6px;
+    box-shadow: inset 0 0 0 2px #0d1135, 0 0 0 2px #0d1135;
+    padding: 20px;
+}
+
+.btn {
+    --bs-btn-padding-x: 18px;
+    --bs-btn-padding-y: 6px;
+    --bs-btn-color: #06123a;
+    --bs-btn-bg: var(--biru);
+    --bs-btn-border-width: 2px;
+    --bs-btn-border-color: #cfe6ff;
+    --bs-btn-border-radius: 999px;
+    --bs-btn-hover-color: #06123a;
+    --bs-btn-hover-bg: var(--biru);
+    --bs-btn-hover-border-color: #cfe6ff;
+    --bs-btn-active-color: #06123a;
+    --bs-btn-active-bg: var(--biru);
+    --bs-btn-active-border-color: #cfe6ff;
+    --bs-btn-focus-box-shadow: none;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: 600;
+    line-height: normal;
+}
+.btn:hover { filter: brightness(1.1); }
+.btn:focus-visible { outline: 3px solid var(--kuning); outline-offset: 2px; }
+
+.btn-garis {
+    --bs-btn-color: var(--teks);
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: var(--garis);
+    --bs-btn-hover-color: var(--teks);
+    --bs-btn-hover-bg: transparent;
+    --bs-btn-hover-border-color: var(--garis);
+    --bs-btn-active-color: var(--teks);
+    --bs-btn-active-bg: transparent;
+    --bs-btn-active-border-color: var(--garis);
+}
+.btn-kecil { --bs-btn-padding-x: 12px; --bs-btn-padding-y: 2px; font-size: 13px; }
+
+.detail .btn, .form-profil .btn {
+    --bs-btn-color: var(--teks);
+    --bs-btn-bg: #11153a;
+    --bs-btn-border-width: 4px;
+    --bs-btn-border-color: var(--garis);
+    --bs-btn-hover-color: var(--teks);
+    --bs-btn-hover-bg: #11153a;
+    --bs-btn-hover-border-color: var(--biru);
+    --bs-btn-active-color: var(--teks);
+    --bs-btn-active-bg: #11153a;
+    --bs-btn-active-border-color: var(--biru);
+}
+
+label, .form-label {
+    display: block;
+    margin: 12px 0 4px;
+    color: var(--redup);
+    font-size: 14px;
+}
+
+.form-control, .form-select {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: normal;
+    color: var(--teks);
+    background-color: #0f1436;
+    border: 2px solid var(--garis);
+    border-radius: 999px;
+    padding: 6px 14px;
+}
+.form-control:focus, .form-select:focus {
+    color: var(--teks);
+    background-color: #0f1436;
+    border-color: var(--garis);
+    box-shadow: none;
+}
+.form-control::placeholder { color: #757575; opacity: 1; }
+
+a:focus-visible, button:focus-visible, .form-control:focus-visible, .form-select:focus-visible {
+    outline: 3px solid var(--kuning);
+    outline-offset: 2px;
+}
+
+.table {
+    --bs-table-color: var(--teks);
+    --bs-table-bg: transparent;
+    --bs-table-border-color: #2c3380;
+    min-width: 480px;
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+.table > :not(caption) > * > * { padding: 9px 10px; white-space: nowrap; }
+.table > :not(:first-child) { border-top: 0; }
+.table > :not(:last-child) > :last-child > * { border-bottom-color: #2c3380; }
+.table thead th { color: var(--redup); font-weight: 400; }
+
+.status { border: 2px solid; border-radius: 10px; padding: 0 10px; font-size: 13px; }
+.status.berhasil { color: var(--hijau); }
+.status.pending  { color: var(--kuning); }
+.status.gagal    { color: var(--merah); }
+
+.alert {
+    margin: 8px 0 0;
+    padding: 0;
+    font-size: 14px;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+}
+.alert-danger  { color: var(--merah); }
+.alert-success { color: var(--hijau); }
+
+.kosong { color: var(--redup); text-align: center; padding: 20px 0; margin: 0; }
+
+.kecil { font-size: 13px; }
+.tengah { text-align: center; }
+
+.judul-halaman {
+    font-size: 34px;
+    color: #6fd0ff;
+    -webkit-text-stroke: 1px #fff;
+    text-shadow: 3px 3px 0 #2a6df0;
+}
+.judul-halaman.kecil { font-size: 26px; margin-bottom: 10px; }
+
+.judul-bagian { font-size: 20px; margin: 0 0 14px; }
+
+.status.draft         { color: var(--redup); }
+.status.diajukan      { color: var(--kuning); }
+.status.direview      { color: var(--biru); }
+.status.revisi        { color: #ffa94d; }
+.status.ditolak       { color: var(--merah); }
+.status.terbit        { color: var(--hijau); }
+.status.disembunyikan { color: var(--redup); }
+.status.ditangguhkan  { color: var(--merah); }
+
+.btn-hapus {
+    --bs-btn-color: var(--merah);
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: var(--merah);
+    --bs-btn-hover-color: var(--merah);
+    --bs-btn-hover-bg: transparent;
+    --bs-btn-hover-border-color: var(--merah);
+    --bs-btn-active-color: var(--merah);
+    --bs-btn-active-bg: transparent;
+    --bs-btn-active-border-color: var(--merah);
+}
+
+.tombol-pixel {
+    flex: none;
+    padding: 0 16px;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--teks);
+    background: #11153a;
+    border: 3px solid #9b7bff;
+    border-radius: 10px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+.tombol-pixel:hover { border-color: var(--biru); color: var(--biru); }
+
+.baris-input { display: flex; gap: 10px; align-items: stretch; }
+.baris-input input { flex: 1; min-width: 0; }
+
+.pesan-ok { color: var(--hijau); }
+.pesan-salah { color: var(--merah); }
